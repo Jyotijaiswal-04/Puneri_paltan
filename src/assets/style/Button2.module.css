@@ -1,0 +1,14 @@
+.btn2 {
+  background: #ff7500;
+  border: 4px solid white;
+  padding: 10px 30px;
+  width: 240px;
+  border-radius: 0;
+  font-size: 20px;
+  color: white;
+  font-family: "Exo-SemiBold";
+  position: relative;
+  z-index: 999;
+  transform: skew(-13deg);
+  transition: all 0.4s ease-in-out;
+}

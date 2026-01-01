@@ -1,0 +1,54 @@
+.Ticket {
+  /* border: 1px solid red;
+  background-color: black; */
+  background-image: linear-gradient(to top, white 50%, black 50%);
+  display: flex;
+}
+.cont {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.div1 {
+  width: 500px;
+  height: 350px;
+  background-color: #2b2521;
+  position: relative;
+  transform: skew(-15deg);
+  z-index: 1;
+}
+.div2 {
+  width: 500px;
+  height: 350px;
+  background-color: black;
+  transform: skew(-15deg);
+}
+.btn {
+  position: absolute;
+  bottom: 150px;
+  right: 110px;
+  width: 100px;
+  z-index: 100;
+}
+@media (max-width: 768px) {
+  .Ticket {
+    flex-direction: column;
+  }
+  .cont {
+    flex-direction: column;
+  }
+  .div1 {
+    width: 420px;
+    transform: none;
+    flex-direction: column;
+  }
+  .div2 {
+    width: 420px;
+    transform: none;
+  }
+  .btn {
+    position: absolute;
+    bottom: 0;
+    right: 180px;
+  }
+}

@@ -1,0 +1,130 @@
+/* .main {
+  background-image: url("../images/descriptionbg.jpg");
+  background-size: cover;
+  background-position: center;
+  height: 100vh; 
+  z-index: 10;
+} */
+.main {
+  background-image: url("../images/descriptionbg.jpg");
+
+  background-position: top;
+  background-position-x: center;
+  background-position-y: top;
+  background-repeat: no-repeat;
+  height: auto;
+  overflow: hidden;
+
+  position: relative;
+}
+.line {
+  height: 250px;
+  top: 5%;
+  width: 2px;
+  background-color: white;
+  position: absolute;
+  left: 50%;
+  transform: translateX(50%);
+  z-index: 9;
+  color: white;
+}
+.scrollDiv {
+  position: absolute;
+  left: 53%;
+  top: 10%;
+  transform: translateX(-50%);
+}
+.scrollDiv h6 {
+  color: white;
+  letter-spacing: 65px;
+  font-size: 20px;
+  text-transform: uppercase;
+}
+/* .outer {
+  display: table;
+  height: 100vh;
+  width: 100%;
+} */
+.inner {
+  display: block;
+  vertical-align: bottom;
+  text-align: center;
+}
+.inner p {
+  background-size: cover;
+  background-position: 35% 20%;
+  font-size: 55px;
+  text-align: justify;
+  line-height: 1.2;
+  padding: 40px 50px;
+  font-family: "Exo-Bold";
+  font-weight: 500;
+
+  position: relative;
+  color: #ff7500;
+  margin-top: 200px;
+}
+.playerCont {
+  margin-top: 200px;
+}
+.playerDiv {
+  margin-top: 200px !important;
+}
+.playerText {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 100px;
+}
+
+.playerText h2 {
+  font-size: 95px !important;
+  margin-left: 15%;
+  text-shadow: 0 0 0 rgba(7, 11, 13, 0.58), 0 0 5px rgba(6, 10, 11, 0.57);
+  color: #ff7500;
+  letter-spacing: 8px;
+}
+.playerImg {
+  margin-bottom: 120px !important;
+
+  width: 100%;
+  max-width: 100%;
+
+  padding: 0;
+}
+
+@media (max-width: 768px) {
+  .inner p {
+    font-size: 25px;
+    margin-top: 300px;
+  }
+  .line {
+    height: 150px;
+    top: 10%;
+  }
+  .scrollDiv {
+    position: absolute;
+    left: 53%;
+    top: 15%;
+    transform: translateX(-50%);
+  }
+  .scrollDiv h6 {
+    color: white;
+    letter-spacing: 25px;
+    font-size: 16px;
+    text-transform: uppercase;
+  }
+  .playerCont {
+    margin-top: 10px;
+  }
+  .playerText h2 {
+    font-size: 40px !important;
+    text-align: center !important;
+    padding-right: 55px;
+    padding-bottom: 40px;
+  }
+  .buttonWrap {
+    position: absolute;
+    left: 18%;
+  }
+}

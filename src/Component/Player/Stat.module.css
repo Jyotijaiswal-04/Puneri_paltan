@@ -1,0 +1,254 @@
+/* ================= BASE STYLES ================= */
+.playerHead {
+    width: 40%;
+    height: 80px;
+    background-color: #FF4400;
+    transform: skew(-12deg);
+    padding: 0 40px;
+    display: flex;
+    justify-content: right;
+    align-items: center;
+    position: relative;
+    left: -5%;
+    z-index: 1;
+}
+
+.playerHead::before,
+.playerHead::after {
+    content: "";
+    width: 8px;
+    height: 77px;
+    background-color: #FF4400;
+    position: absolute;
+    z-index: 9999;
+    transform: skew(-4deg);
+}
+
+.playerHead::before {
+    right: -3%;
+}
+
+.playerHead::after {
+    right: -6%;
+}
+
+.result {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+    flex-wrap: wrap;
+}
+
+.ress {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.res {
+    width: 110px;
+    height: 85px;
+    background-color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 10px;
+    border-radius: 10px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.res p {
+    font-size: 30px;
+    font-weight: 600;
+}
+
+.resp {
+    font-size: 18px;
+    font-weight: 400;
+    text-align: center;
+}
+
+.percentage {
+    width: 220px;
+    height: 220px;
+    border-radius: 50%;
+    background-color: #FF4400;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.percentage .percent {
+    width: 80%;
+    height: 80%;
+    border-radius: 50%;
+    background-color: white;
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+.percentage .percent h3 {
+    font-size: 25px;
+    font-weight: 400;
+}
+
+.percentage .percent p {
+    font-size: 35px;
+    font-weight: 600;
+}
+
+.permain {
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    /* gap: 50px; */
+    flex-wrap: wrap;
+}
+
+
+@media (max-width: 992px) {
+    .playerHead {
+        width: 60%;
+        height: 70px;
+        transform: skew(-8deg);
+        justify-content: center;
+        left: 0;
+        padding: 0 25px;
+    }
+
+    .playerHead::before,
+    .playerHead::after {
+        display: none;
+    }
+
+    .result {
+        flex-direction: column;
+        gap: 25px;
+    }
+
+    .res {
+        width: 120px;
+        height: 80px;
+    }
+
+    .res p {
+        font-size: 26px;
+    }
+
+    .resp {
+        font-size: 16px;
+    }
+
+    .percentage {
+        width: 180px;
+        height: 180px;
+    }
+
+    .percentage .percent p {
+        font-size: 30px;
+    }
+
+    .permain {
+        flex-direction: column;
+    }
+}
+
+
+@media (max-width: 768px) {
+    .playerHead {
+        width: 80%;
+        height: 65px;
+        transform: skew(-6deg);
+        justify-content: center;
+        padding: 0 15px;
+    }
+
+    .result {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .res {
+        width: 100px;
+        height: 70px;
+    }
+
+    .res p {
+        font-size: 22px;
+    }
+
+    .resp {
+        font-size: 14px;
+    }
+
+    .percentage {
+        width: 150px;
+        height: 150px;
+    }
+
+    .percentage .percent h3 {
+        font-size: 18px;
+    }
+
+    .percentage .percent p {
+        font-size: 25px;
+    }
+
+    .permain {
+        flex-direction: column;
+        gap: 25px;
+    }
+}
+
+
+@media (max-width: 576px) {
+    .playerHead {
+        width: 90%;
+        height: 55px;
+        transform: skew(-4deg);
+        justify-content: center;
+        padding: 0 10px;
+    }
+
+    .result {
+        flex-direction: column;
+        align-items: center;
+        gap: 15px;
+    }
+
+    .res {
+        width: 85px;
+        height: 60px;
+    }
+
+    .res p {
+        font-size: 18px;
+    }
+
+    .resp {
+        font-size: 13px;
+    }
+
+    .percentage {
+        width: 130px;
+        height: 130px;
+    }
+
+    .percentage .percent h3 {
+        font-size: 16px;
+    }
+
+    .percentage .percent p {
+        font-size: 22px;
+    }
+
+    .permain {
+        display: block;
+        text-align: center;
+    }
+}

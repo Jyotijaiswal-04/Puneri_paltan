@@ -1,0 +1,164 @@
+.NewsLetter {
+  background-color: #ff7500;
+  color: white;
+  height: auto;
+
+  width: 80%;
+  margin: 0 auto;
+  padding: 30px 50px 30px 70px;
+  margin-top: 50px;
+  transform: skew(-15deg);
+  display: flex;
+  gap: 50px;
+  margin-bottom: 20px;
+  position: relative;
+  bottom: 85px;
+  z-index: 10;
+}
+.text h1 {
+  font-family: "Love-Nature";
+  color: white;
+  font-size: 28px;
+  font-weight: 800;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+.inputField::placeholder {
+  color: #82767682;
+  opacity: 1;
+}
+.btn {
+  background: linear-gradient(to right, #df3100 0, #ffc400 100%);
+  border: 0;
+  padding: 4px 20px;
+  width: 80px;
+  border-radius: 0;
+  font-size: 16px;
+  color: white;
+  font-family: "Exo-SemiBold";
+  position: relative;
+  z-index: 999;
+  /* transform: skew(-15deg); */
+  transition: all 0.4s ease-in-out;
+  margin-left: 10px;
+}
+.btn:hover {
+  background-image: linear-gradient(
+    to right,
+    #df3100 0,
+    #ff7500 25%,
+    white 50%,
+    #ff7500 75%,
+    #df3100 100%
+  );
+  background-position: 100% 0;
+  transition: all 0.4s ease-in-out;
+  background-size: 300% 100%;
+}
+
+/* partner section */
+.partner {
+  width: 100%;
+  height: 60vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  gap: 50px;
+  margin-bottom: 150px;
+}
+.logo {
+  display: flex;
+
+  gap: 100px;
+}
+.partner h2 {
+  text-align: center;
+  padding-top: 30px;
+  padding-bottom: 30px;
+  font-size: 100px !important;
+  letter-spacing: 7px;
+  font-weight: bold;
+  margin: 0;
+  color: #ff7500;
+  text-transform: uppercase;
+}
+.partner h6 {
+  font-family: "Exo-Light";
+  font-size: 16px;
+  color: black;
+  text-align: center;
+  letter-spacing: 2px;
+  margin: 0;
+  padding-top: 20px;
+}
+
+@media (max-width: 768px) {
+  .NewsLetter {
+    flex-direction: column;
+    gap: 20px;
+    padding: 10px;
+    width: 80%;
+    /* transform: none;  */
+    align-items: center;
+    bottom: 80px;
+  }
+
+  .text h1 {
+    font-size: 16px;
+    text-align: center;
+  }
+
+  .btn1 {
+    display: flex;
+    /* flex-direction: column; */
+    align-items: center;
+    gap: 10px;
+    transform: none !important;
+  }
+
+  .inputField {
+    width: 100% !important;
+    max-width: 280px;
+  }
+
+  .btn {
+    width: 100px;
+    padding: 6px 15px;
+    font-size: 14px;
+    margin-left: 0;
+  }
+
+  .partner {
+    height: auto;
+    margin-bottom: 60px;
+    gap: 10px;
+    padding: 20px;
+  }
+
+  .partner h2 {
+    font-family: "Love Nature", sans-serif !important;
+    font-size: 40px !important;
+    letter-spacing: 3px;
+  }
+
+  .logo {
+    align-items: center;
+    gap: 30px;
+  }
+
+  .logo img,
+  .force img {
+    width: 150px;
+    height: auto;
+  }
+
+  .partner h6 {
+    font-size: 14px;
+    padding-top: 10px;
+  }
+
+  .force {
+    text-align: center;
+  }
+}

@@ -1,0 +1,77 @@
+.fixer {
+  margin-top: 70px;
+  position: relative;
+  z-index: 9;
+  overflow: hidden;
+}
+.text {
+  position: absolute;
+  top: 45%;
+  left: 15%;
+  transform: translateX(50%);
+  z-index: 9;
+}
+.text h1 {
+  font-family: "Love-Nature";
+  font-size: 100px;
+  font-weight: 900;
+  letter-spacing: 7px;
+  line-height: 0;
+  padding: 10px;
+  margin: 0;
+  color: #ff7500;
+}
+.text h2 {
+  font-family: "Love-Nature";
+  font-weight: 900;
+  font-size: 100px;
+  letter-spacing: 7px;
+
+  margin: 0;
+  padding-left: 45px !important;
+  color: white;
+}
+.btn {
+  position: absolute;
+  left: 15%;
+}
+.imgbg {
+  width: 100%;
+  height: auto;
+  display: block;
+  object-fit: cover;
+}
+
+@media (max-width: 768px) {
+  .imgbg {
+    height: 450px !important; /* Force larger height */
+    width: 100%;
+    object-fit: cover;
+    object-position: center;
+    display: block;
+  }
+
+  .text {
+    top: 45%;
+    left: 20%;
+    transform: translateX(0);
+    text-align: left;
+  }
+
+  .text h1,
+  .text h2 {
+    font-size: 60px;
+    letter-spacing: 3px;
+    padding: 5px 0;
+  }
+
+  .text h2 {
+    padding-left: 15px !important;
+  }
+
+  .btn {
+    position: relative;
+    left: 0;
+    margin-top: 20px;
+  }
+}

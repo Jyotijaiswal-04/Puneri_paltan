@@ -1,0 +1,157 @@
+.banner {
+  background: url(../images/yuva-paltan-banner.jpg);
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  height: 700px;
+  position: relative;
+}
+.title {
+  padding: 200px;
+}
+.title img {
+  width: 400px;
+  position: absolute;
+  top: 40%;
+}
+.title h1 {
+  position: absolute;
+  top: 50%;
+  left: 15%;
+  font-size: 80px;
+  color: white;
+  font-weight: bold;
+  letter-spacing: 10px;
+  text-transform: uppercase;
+}
+/* about sec */
+.about {
+  width: 100%;
+  height: 80vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+}
+.about h1 {
+  font-family: "Love-Nature";
+  font-size: 70px;
+  font-weight: bold;
+  color: black;
+  text-align: center;
+  letter-spacing: 7px;
+  text-transform: uppercase;
+}
+.about h2 {
+  font-family: "Love-Nature";
+  font-size: 77px;
+  font-weight: bold;
+  color: #ff7500;
+  text-align: center;
+  letter-spacing: 5px;
+  text-transform: uppercase;
+}
+.about p {
+  width: 60%;
+  font-size: 22px;
+  color: black;
+  line-height: 1.3;
+  text-align: justify;
+}
+
+/* player sec*/
+.player {
+  background-image: url("../images/descriptionbg.jpg");
+
+  background-position: top;
+  background-position-x: center;
+  background-position-y: top;
+  background-repeat: no-repeat;
+  height: auto;
+  overflow: hidden;
+
+  position: relative;
+  padding-top: 100px;
+}
+.playerText {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  margin-top: 100px;
+  padding-left: 100px;
+}
+.playerText h1 {
+  font-size: 35px !important;
+
+  text-shadow: 0 0 0 rgba(7, 11, 13, 0.58), 0 0 5px rgba(6, 10, 11, 0.57);
+  color: white;
+  text-transform: uppercase;
+  letter-spacing: 8px;
+}
+.playerText h2 {
+  font-size: 75px !important;
+
+  text-shadow: 0 0 0 rgba(7, 11, 13, 0.58), 0 0 5px rgba(6, 10, 11, 0.57);
+  color: #ff7500;
+  font-weight: bold;
+  text-transform: uppercase;
+  letter-spacing: 8px;
+}
+.playerImg {
+  margin-bottom: 120px !important;
+
+  width: 100%;
+  max-width: 100%;
+
+  padding: 0;
+}
+
+/* gheuntak sec */
+.gheuntak {
+  background: url(../images/gheuntak-banner.jpg);
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  height: 700px;
+  position: relative;
+}
+@media (max-width: 768px) {
+  .banner {
+    background: url("../images/banner-mob-yuvapaltan.jpg");
+
+    height: 600px;
+    background-position: 50%;
+  }
+  .title {
+    display: none;
+  }
+
+  .about h1 {
+    font-size: 55px;
+  }
+  .about h2 {
+    font-size: 40px;
+  }
+  .about p {
+    width: 90%;
+    font-size: 18px;
+    line-height: normal;
+  }
+  .playerText h1 {
+    font-size: 20px;
+    text-align: center;
+  }
+  .playerText h2 {
+    font-size: 40px;
+    text-align: center;
+  }
+  .playerImg {
+    margin-bottom: 20px !important;
+
+    width: 100%;
+    max-width: 100%;
+
+    padding: 0;
+  }
+}

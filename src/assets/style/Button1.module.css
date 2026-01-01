@@ -1,0 +1,27 @@
+.btn1 {
+  background: linear-gradient(to right, #df3100 0, #ff7500 100%);
+  border: 0;
+  padding: 8px 30px;
+  width: 280px;
+  border-radius: 0;
+  font-size: 20px;
+  color: white;
+  font-family: "Exo-SemiBold";
+  position: relative;
+  z-index: 999;
+  transform: skew(-15deg);
+  transition: all 0.4s ease-in-out;
+}
+.btn1:hover {
+  background-image: linear-gradient(
+    to right,
+    #df3100 0,
+    #ff7500 25%,
+    white 50%,
+    #ff7500 75%,
+    #df3100 100%
+  );
+  background-position: 100% 0;
+  transition: all 0.4s ease-in-out;
+  background-size: 300% 100%;
+}
